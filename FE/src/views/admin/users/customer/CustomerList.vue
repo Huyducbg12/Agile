@@ -1,4 +1,4 @@
-<script setup lang="tsx">
+<script setup lang="ts">
 import { debounce } from 'lodash'
 import { h, onMounted, reactive, ref } from 'vue'
 import { useRouter } from 'vue-router'

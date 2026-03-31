@@ -1,7 +1,35 @@
 const env = import.meta.env || {}
 
-export const VITE_BASE_URL_SERVER = env.VITE_BASE_URL_SERVER as string
-export const VITE_BASE_URL_CLIENT = env.VITE_BASE_URL_CLIENT as string
+function resolveRuntimeOrigin(rawUrl: string | undefined, fallbackPort: string) {
+  if (!rawUrl) {
+    if (typeof window === 'undefined') {
+      return `http://localhost:${fallbackPort}`
+    }
+
+    return `${window.location.protocol}//${window.location.hostname}:${fallbackPort}`
+  }
+
+  try {
+    const parsedUrl = new URL(rawUrl)
+    if (typeof window !== 'undefined') {
+      const browserHost = window.location.hostname
+      const isLocalHost = ['localhost', '127.0.0.1'].includes(parsedUrl.hostname)
+      const isRemoteBrowser = !['localhost', '127.0.0.1'].includes(browserHost)
+
+      if (isLocalHost && isRemoteBrowser) {
+        parsedUrl.hostname = browserHost
+      }
+    }
+
+    return parsedUrl.toString().replace(/\/$/, '')
+  }
+  catch {
+    return rawUrl.replace(/\/$/, '')
+  }
+}
+
+export const VITE_BASE_URL_SERVER = resolveRuntimeOrigin(env.VITE_BASE_URL_SERVER as string, '8080')
+export const VITE_BASE_URL_CLIENT = resolveRuntimeOrigin(env.VITE_BASE_URL_CLIENT as string, '5174')
 
 export const API_URL = `${VITE_BASE_URL_SERVER}/api/v1` as string
 

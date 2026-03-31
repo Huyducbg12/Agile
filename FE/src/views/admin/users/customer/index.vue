@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import CustomerList from "./CustomerList.vue";
+import CustomerList from './CustomerList.vue'
 </script>
 
 <template>

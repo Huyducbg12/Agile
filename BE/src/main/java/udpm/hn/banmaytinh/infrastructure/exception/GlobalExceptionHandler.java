@@ -7,6 +7,8 @@ import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.HttpRequestMethodNotSupportedException;
+import org.springframework.web.servlet.resource.NoResourceFoundException;
 import udpm.hn.banmaytinh.core.common.base.ResponseObject;
 import udpm.hn.banmaytinh.exception.AppException;
 
@@ -42,6 +44,23 @@ public class GlobalExceptionHandler {
     ) {
         return ResponseEntity.badRequest()
                 .body(ResponseObject.errorForward(exception.getMessage(), HttpStatus.BAD_REQUEST));
+    }
+
+    @ExceptionHandler(HttpRequestMethodNotSupportedException.class)
+    public ResponseEntity<ResponseObject<Void>> handleMethodNotSupported(
+            HttpRequestMethodNotSupportedException exception
+    ) {
+        String message = "Phuong thuc '" + exception.getMethod() + "' khong duoc ho tro cho endpoint nay";
+        return ResponseEntity.status(HttpStatus.METHOD_NOT_ALLOWED)
+                .body(ResponseObject.errorForward(message, HttpStatus.METHOD_NOT_ALLOWED));
+    }
+
+    @ExceptionHandler(NoResourceFoundException.class)
+    public ResponseEntity<ResponseObject<Void>> handleNoResourceFound(
+            NoResourceFoundException exception
+    ) {
+        return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                .body(ResponseObject.errorForward("Khong tim thay tai nguyen", HttpStatus.NOT_FOUND));
     }
 
     @ExceptionHandler(Exception.class)

@@ -20,10 +20,18 @@ function isPublicHost() {
   return hostname !== 'localhost' && hostname !== '127.0.0.1'
 }
 
+function isLocalAdminHost() {
+  return !isPublicHost()
+}
+
 function isCustomerRoute(to: any) {
   return to.matched.some((record: any) =>
     ['customer', 'customer-account'].includes(record.meta?.appArea),
   )
+}
+
+function isCustomerFacingRoute(to: any) {
+  return isCustomerRoute(to) || to.name === 'login_customer'
 }
 
 function isCustomerProtectedRoute(to: any) {
@@ -91,6 +99,19 @@ export function setupRouterGuard(router: Router) {
     const isLogin = Boolean(accessToken)
     const isCustomer = isCustomerRole(roleCode)
     const isInternalUser = isAdminPanelRole(roleCode)
+
+    if (isLocalAdminHost() && isCustomerFacingRoute(to)) {
+      next({
+        path: isInternalUser ? resolveDefaultInternalPath(userInfo) : '/login-admin',
+        replace: true,
+      })
+      return
+    }
+
+    if (isPublicHost() && (to.name === 'login_admin' || isInternalRoute(to))) {
+      next({ path: '/', replace: true })
+      return
+    }
 
     if (isPublicHost() && to.path === '/login-admin') {
       next({ path: '/', replace: true })
