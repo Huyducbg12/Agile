@@ -1,0 +1,293 @@
+ADMIN BACKEND ROADMAP - DA_BANMAYTINH
+
+Trang thai:
+[ ] Chua lam
+[~] Da co mot phan / can hoan thien
+[x] Hoan tat
+
+Muc tieu tong quat:
+- Xay dung BE admin cho he thong ban may tinh theo huong production-ready, khong chi CRUD.
+- Moi module phai co: API ro rang, validation, phan quyen, log thay doi, response format thong nhat, du lieu mau, test case bien, va kha nang mo rong.
+- Uu tien hoan thien cac module phuc vu van hanh admin truoc, sau do mo rong den giao tiep, bao cao, ticket va hau mai.
+
+P0. Nen tang bat buoc
+[~] Authentication: login, logout, refresh token, session, force change password
+[~] Authorization: role, permission theo man hinh va theo hanh dong
+[~] Audit log: dang nhap, thao tac CRUD, doi gia, doi ton kho, doi trang thai don
+[ ] Global workflow/state management cho san pham, don hang, voucher, promotion, thanh toan
+[ ] Search/filter/sort/pagination thong nhat toan he thong
+[ ] Error handling, validation, duplicate guard, concurrent guard, idempotency
+[ ] Upload media/anh va gan anh cho san pham, brand, banner
+[ ] Notification framework: email, SMS, thong bao he thong, realtime hook
+
+P1. Dashboard admin
+[~] Tong quan doanh thu hom nay / tuan / thang / nam
+[~] Tong don online
+[~] Tong hoa don tai quay
+[ ] Tong khach hang moi theo ngay / tuan / thang
+[~] Tong nhan vien dang hoat dong
+[~] Top san pham ban chay
+[~] San pham sap het hang
+[ ] San pham ton kho lau
+[~] Voucher dang hoat dong
+[~] Dot giam gia dang hoat dong
+[ ] Don cho xac nhan
+[ ] Don bi huy
+[ ] Ty le hoan don / hoan tien
+[~] Bieu do doanh thu
+[~] Bieu do so don
+[~] Top khach hang mua nhieu
+[ ] Hoat dong gan day cua admin / staff
+[ ] Canh bao he thong quan trong
+
+P2. Quan ly san pham
+[~] CRUD san pham
+[~] CRUD san pham chi tiet
+[~] Thuoc tinh: brand, cpu, gpu, ram, o cung, pin, he dieu hanh, man hinh, chat lieu, mau sac, cong ket noi, imei, anh
+[ ] Category / danh muc cha-con
+[ ] Gia nhap
+[~] Gia ban
+[ ] Gia khuyen mai huu hieu
+[ ] Mo ta ngan / mo ta chi tiet day du
+[~] Anh dai dien / album anh
+[ ] SKU unique guard
+[ ] Tag: moi, hot, ban chay
+[ ] SEO: slug, meta title, meta description
+[ ] San pham lien quan
+[ ] San pham combo
+[ ] Hien thi trang chu
+[ ] Search / filter / sort / paging nang cao
+
+P3. Quan ly ton kho
+[ ] Nhap kho
+[ ] Xuat kho
+[ ] Dieu chinh ton
+[ ] Kiem ke kho
+[ ] Chuyen kho neu co nhieu kho
+[ ] Lich su ton kho
+[ ] Ly do dieu chinh
+[ ] Tham chieu hoa don / phieu nhap / giao dich
+[ ] Chan ton am
+[ ] Chan race condition khi cap nhat ton
+[ ] Canh bao ton thap / ton am / ton lau
+
+P4. Quan ly khach hang
+[~] Tao / sua / khoa-mo khoa khach hang
+[~] Reset mat khau
+[ ] Lich su mua hang
+[ ] Voucher cua khach
+[ ] Lich su chat
+[ ] Lich su SMS / email
+[ ] Lich su thay doi du lieu
+[ ] Nhan khach hang: moi / thuong / than thiet / VIP / blacklist
+[ ] Tong chi tieu / so don / gia tri don trung binh
+[ ] Goi y cham soc lai khach hang cu
+
+P5. Quan ly nhan vien
+[~] Tao / sua / khoa-mo khoa nhan vien
+[~] Gan role co ban
+[ ] Permission chi tiet
+[~] Reset mat khau
+[ ] Log hoat dong
+[ ] Lich su thao tac
+[ ] Gui thong bao / SMS / email cho nhan vien
+[ ] Chat noi bo
+[ ] Giao viec / ghi chu noi bo
+[ ] Theo doi hieu suat nhan vien
+
+P6. Quan ly don hang online
+[~] Danh sach / chi tiet don hang
+[ ] Cap nhat trang thai don
+[ ] Xac nhan don
+[ ] Huy don
+[ ] In hoa don
+[ ] Hoan tien
+[ ] Ghi chu noi bo
+[ ] Gui thong bao khi doi trang thai
+[ ] Theo doi ma van don
+[ ] Lich su doi trang thai va nguoi thao tac
+[ ] Rule chuyen trang thai hop le
+
+P7. Ban hang tai quay (POS)
+[ ] Tao hoa don tai quay
+[ ] Them / sua / xoa san pham trong hoa don
+[ ] Gan khach hang
+[ ] Ap voucher / promotion
+[ ] Thanh toan 1 hoac nhieu phuong thuc
+[ ] Hoa don nhap
+[ ] Huy hoa don
+[ ] Giu don tam
+[ ] Nhieu hoa don song song
+[ ] Chuyen hoa don cho nhan vien khac
+[ ] In bill
+[ ] Hoan / doi hang tai quay
+[ ] Theo doi ca ban hang
+[ ] QR / barcode scan realtime, debounce, anti-double-add
+
+P8. Gio hang online
+[ ] Xem gio hang khach
+[ ] Clear cart khi loi
+[ ] Kiem tra san pham loi trong gio
+[ ] Kiem tra gia tai thoi diem them vao gio
+[ ] Lich su thay doi gio hang
+
+P9. Voucher
+[~] CRUD voucher
+[~] Gan voucher cho 1 hoac nhieu khach hang
+[ ] So luot dung tong
+[ ] So luot dung moi khach
+[ ] Dieu kien don toi thieu
+[ ] Theo nhom khach hang
+[ ] Theo loai don
+[ ] Theo khu vuc
+[ ] Theo phuong thuc thanh toan
+[ ] Gui voucher qua email / SMS
+[ ] Lich su su dung voucher
+
+P10. Promotion
+[~] CRUD dot giam gia
+[~] Gan san pham / ap toan bo san pham
+[ ] Gan danh muc
+[ ] Gan khach hang / nhom khach hang
+[ ] Rule conflict khuyen mai
+[ ] Rule uu tien / cong don
+[ ] Theo doi hieu qua promotion
+[ ] Gui thong bao chuong trinh
+
+P11. Thanh toan
+[ ] COD
+[ ] Chuyen khoan
+[ ] Vi dien tu
+[ ] The
+[ ] Thanh toan hon hop tai quay
+[ ] Lich su thanh toan
+[ ] Hoan tien
+[ ] Retry giao dich loi
+[ ] Doi soat thanh toan
+[ ] Ma giao dich / trang thai giao dich
+
+P12. Dia chi
+[~] CRUD dia chi
+[ ] Dia chi mac dinh
+[ ] Validate dia chi
+[ ] Phan loai dia chi giao hang / xuat hoa don
+
+P13. Media / file
+[ ] Upload anh
+[ ] Xoa anh
+[ ] Chon anh dai dien
+[ ] Quan ly album
+[ ] Kiem tra dung luong
+[ ] Nen anh
+[ ] Gan CDN neu can
+
+P14. Notification / Email / SMS
+[~] Hook gui email tao tai khoan
+[ ] SMTP that
+[ ] SMS provider
+[ ] Notification trong he thong
+[ ] Realtime notification
+[ ] Log lich su gui
+[ ] Trigger cho reset password, order status, voucher, promotion, inventory, security
+
+P15. Chat / tin nhan
+[ ] Chat noi bo admin-staff
+[ ] Chat voi khach hang
+[ ] Hoi thoai theo don hang / ticket / bao hanh
+[ ] Gui file / anh
+[ ] Trang thai da xem
+[ ] Mau tin nhan nhanh
+[ ] Chuyen hoi thoai
+[ ] Log thoi gian phan hoi
+
+P16. Bao cao / thong ke
+[~] Dashboard thong ke co ban
+[ ] Bao cao loi nhuan
+[ ] Hieu qua voucher
+[ ] Hieu qua promotion
+[ ] Hieu qua nhan vien
+[ ] Top danh muc
+[ ] Hang ton lau
+[ ] Toc do ban hang
+[ ] Ty le chuyen doi
+[ ] Export Excel / PDF
+
+P17. Settings
+[ ] Cau hinh email
+[ ] Cau hinh SMS
+[ ] Cau hinh thanh toan
+[ ] Cau hinh van chuyen
+[ ] Cau hinh muc canh bao ton kho
+[ ] Cau hinh giu gio hang / don nhap POS
+[ ] Cau hinh role mac dinh
+[ ] Cau hinh thong tin cua hang
+[ ] Banner / noi dung trang chu
+[ ] Template email / SMS
+
+P18. Bao hanh / hau mai
+[ ] Tiep nhan bao hanh
+[ ] Tao phieu bao hanh
+[ ] Theo doi trang thai bao hanh
+[ ] Ghi nhan loi san pham
+[ ] Doi tra
+[ ] Lich su bao hanh theo khach / san pham
+
+P19. Nha cung cap / nhap hang
+[ ] CRUD nha cung cap
+[ ] Tao phieu nhap
+[ ] Lich su nhap hang
+[ ] Gia nhap theo nha cung cap
+[ ] Cong no neu can
+
+P20. QR / Barcode nang cao
+[ ] Sinh QR cho san pham
+[ ] In tem ma
+[ ] Mapping barcode / QR
+[ ] Kiem tra ma trung
+[ ] Scan mo nhanh trang chi tiet admin
+[ ] Scan de nhap kho / ban hang / kiem ke
+
+P21. Banner / noi dung website
+[ ] CRUD banner
+[ ] Slider trang chu
+[ ] Khoi noi dung gioi thieu
+[ ] Tin tuc / blog
+[ ] Chinh sach bao hanh / doi tra / van chuyen
+
+P22. Review / so sanh / yeu thich
+[ ] Quan ly review / rating
+[ ] Quan ly hoi dap san pham
+[ ] Quan ly yeu thich
+[ ] Quan ly so sanh san pham
+[ ] An review vi pham
+[ ] Phan hoi review
+
+P23. Ticket ho tro / CSKH
+[ ] Tao ticket
+[ ] Gan ticket cho nhan vien
+[ ] Theo doi trang thai xu ly
+[ ] Gan ticket voi don hang / khach hang
+[ ] Chat trong ticket
+[ ] SLA phan hoi
+
+P24. Import / export du lieu
+[ ] Import san pham tu Excel
+[ ] Import ton kho
+[ ] Import khach hang
+[ ] Export don hang
+[ ] Export bao cao
+[ ] Export log
+
+Checklist chat luong bat buoc truoc khi xem la done:
+[ ] Happy case
+[ ] Invalid input
+[ ] Duplicate
+[~] Unauthorized
+[~] Forbidden
+[ ] Concurrent update
+[ ] Boundary value
+[ ] Sai workflow / sai trang thai
+[ ] Loi gui email / SMS
+[ ] Loi mang / retry
+[ ] Seed du lieu mau
+[~] Log / audit day du
