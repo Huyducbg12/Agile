@@ -23,7 +23,7 @@ import java.io.Serializable;
 @Entity
 @Table(name = "anh_san_pham")
 public class AnhSanPham extends PrimaryEntity implements Serializable {
-
+/// ////
     @Column(name = "ma_anh_san_pham", length = EntityProperties.LENGTH_CODE)
     private String maAnhSanPham;
 
