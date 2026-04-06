@@ -9,9 +9,7 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 @EnableAsync
 @EnableScheduling
 public class BanMayTinhApplication {
-
     public static void main(String[] args) {
         SpringApplication.run(BanMayTinhApplication.class, args);
     }
 }
-///////////
