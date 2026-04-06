@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#041C32"/>
+  <circle cx="1260" cy="140" r="220" fill="#0F6CBD" fill-opacity="0.28"/>
+  <circle cx="250" cy="760" r="280" fill="#38BDF8" fill-opacity="0.16"/>
+  <rect x="104" y="120" width="620" height="620" rx="48" fill="white" fill-opacity="0.08" stroke="white" stroke-opacity="0.14"/>
+  <path d="M390 300H790C820.928 300 846 325.072 846 356V620C846 650.928 820.928 676 790 676H390C359.072 676 334 650.928 334 620V356C334 325.072 359.072 300 390 300Z" fill="#0E7490"/>
+  <path d="M430 342H750C766.569 342 780 355.431 780 372V576H400V372C400 355.431 413.431 342 430 342Z" fill="#E0F2FE"/>
+  <path d="M346 622H834L770 706H410L346 622Z" fill="#0F172A"/>
+  <path d="M498 650H682L660 688H520L498 650Z" fill="#38BDF8"/>
+  <path d="M900 212C1034 284 1118 388 1194 522" stroke="#38BDF8" stroke-width="18" stroke-linecap="round"/>
+  <path d="M932 182C1090 250 1228 346 1360 482" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"/>
+  <path d="M958 152C1104 220 1248 280 1420 350" stroke="#E2E8F0" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 16"/>
+  <text x="120" y="170" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800">TECHFLOW LAPTOP</text>
+  <text x="120" y="240" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">Hiệu năng mạnh, trải nghiệm công nghệ vượt trội</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#0F172A"/>
+  <rect x="0" y="0" width="1600" height="900" fill="url(#paint0_linear)"/>
+  <circle cx="280" cy="180" r="190" fill="#60A5FA" fill-opacity="0.25"/>
+  <circle cx="1320" cy="700" r="240" fill="#22D3EE" fill-opacity="0.18"/>
+  <rect x="170" y="174" width="1260" height="560" rx="42" fill="#020617" fill-opacity="0.42" stroke="white" stroke-opacity="0.18"/>
+  <path d="M412 286H1130C1160.93 286 1186 311.072 1186 342V566C1186 596.928 1160.93 622 1130 622H412C381.072 622 356 596.928 356 566V342C356 311.072 381.072 286 412 286Z" fill="#F8FAFC"/>
+  <path d="M434 306H1108C1124.57 306 1138 319.431 1138 336V524H404V336C404 319.431 417.431 306 434 306Z" fill="#DBEAFE"/>
+  <path d="M312 636H1230L1138 730H404L312 636Z" fill="#111827"/>
+  <path d="M592 662H948L916 712H624L592 662Z" fill="#2563EB"/>
+  <text x="168" y="144" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="800">Laptop chuẩn công việc</text>
+  <text x="168" y="804" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">Thiết kế hiện đại, bền bỉ và tối ưu cho dân văn phòng lẫn sáng tạo nội dung</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="149" y1="78" x2="1502" y2="858" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F6CBD"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+</svg>
