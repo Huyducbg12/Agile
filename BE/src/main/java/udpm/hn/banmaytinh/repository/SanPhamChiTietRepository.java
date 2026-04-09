@@ -25,4 +25,5 @@ public interface SanPhamChiTietRepository extends JpaRepository<SanPhamChiTiet, 
             where spct.status = :status
             """)
     List<SanPhamChiTiet> findDashboardProducts(@Param("status") EntityStatus status);
+    //
 }
