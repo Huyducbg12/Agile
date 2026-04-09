@@ -1,0 +1,24 @@
+{
+  "common": {
+    "primaryColor": "#0f6cbd",
+    "primaryColorHover": "#2785d8",
+    "primaryColorPressed": "#0c589d",
+    "primaryColorSuppl": "#2785d8",
+    "infoColor": "#0f6cbd",
+    "infoColorHover": "#2785d8",
+    "infoColorPressed": "#0c589d",
+    "infoColorSuppl": "#2785d8",
+    "successColor": "#0f6cbd",
+    "successColorHover": "#2785d8",
+    "successColorPressed": "#0c589d",
+    "successColorSuppl": "#2785d8",
+    "warningColor": "#f0a020",
+    "warningColorHover": "#fcb040",
+    "warningColorPressed": "#c97c10",
+    "warningColorSuppl": "#fcb040",
+    "errorColor": "#d03050",
+    "errorColorHover": "#de576d",
+    "errorColorPressed": "#ab1f3f",
+    "errorColorSuppl": "#de576d"
+  }
+}

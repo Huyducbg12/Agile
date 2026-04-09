@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#082F49"/>
+  <rect width="1600" height="900" fill="url(#paint0_radial)"/>
+  <circle cx="1180" cy="180" r="210" fill="#38BDF8" fill-opacity="0.2"/>
+  <circle cx="290" cy="690" r="250" fill="#0F6CBD" fill-opacity="0.22"/>
+  <path d="M334 292H1008C1038.93 292 1064 317.072 1064 348V574C1064 604.928 1038.93 630 1008 630H334C303.072 630 278 604.928 278 574V348C278 317.072 303.072 292 334 292Z" fill="#0F172A"/>
+  <path d="M360 322H982C998.569 322 1012 335.431 1012 352V538H330V352C330 335.431 343.431 322 360 322Z" fill="#E0F2FE"/>
+  <path d="M248 648H1094L1020 726H322L248 648Z" fill="#020617"/>
+  <path d="M504 670H842L814 714H532L504 670Z" fill="#38BDF8"/>
+  <path d="M1120 246L1362 490" stroke="#E0F2FE" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1082 292L1324 534" stroke="#38BDF8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M1048 336L1278 568" stroke="#0F6CBD" stroke-width="16" stroke-linecap="round"/>
+  <text x="124" y="148" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="70" font-weight="800">Workstation cho dân kỹ thuật</text>
+  <text x="124" y="228" fill="#BFDBFE" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">Laptop cho lập trình, đồ họa, AI và xử lý đa nhiệm nặng</text>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 450) rotate(90) scale(520 920)">
+      <stop stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0.25"/>
+    </radialGradient>
+  </defs>
+</svg>

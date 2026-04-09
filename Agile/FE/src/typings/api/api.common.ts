@@ -1,0 +1,33 @@
+export interface PaginationParams {
+  page?: number;
+  size?: number;
+  orderBy?: string;
+  sortBy?: string;
+  q?: string;
+}
+
+export interface DefaultResponse<T> {
+  isSuccess: boolean;
+  success?: boolean;
+  data: T;
+  message: string;
+  status: string;
+  timestamp?: string;
+}
+
+export interface PaginationResponse<T> {
+  data: T;
+  content: T;
+  totalPages: number;
+  totalElements: number;
+  currentPage: number;
+}
+
+export type ResponseList = {
+  id?: string;
+  orderNumber?: number;
+};
+
+export type NullableOptional<T> = {
+  [K in keyof T]?: T[K] | null
+}
